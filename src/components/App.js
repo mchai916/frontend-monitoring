@@ -5,6 +5,9 @@ import "./App.css";
 import blissImg from "../assets/bliss.png";
 import afghanGirlImg from "../assets/afghan-girl.jpg";
 import earthriseImg from "../assets/earthrise.jpg";
+import migrantMotherImg from "../assets/migrant-mother.jpg";
+import lunchSkyscraperImg from "../assets/lunch-skyscraper.jpg";
+import vjDayKissImg from "../assets/vj-day-kiss.jpg";
 
 const request = require('request');
 
@@ -38,6 +41,24 @@ class App extends Component {
         name: "Earthrise",
         price: 7500,
         img: earthriseImg
+      },
+      {
+        id: "migrant-mother",
+        name: "Migrant Mother",
+        price: 10000,
+        img: migrantMotherImg
+      },
+      {
+        id: "lunch-skyscraper",
+        name: "Lunch atop a Skyscraper",
+        price: 12500,
+        img: lunchSkyscraperImg
+      },
+      {
+        id: "vj-day-kiss",
+        name: "V-J Day in Times Square",
+        price: 15000,
+        img: vjDayKissImg
       }
     ];
     this.buyItem = this.buyItem.bind(this);
