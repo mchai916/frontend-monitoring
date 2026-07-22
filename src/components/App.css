@@ -62,8 +62,9 @@ main header h1::before {
 }
 
 .inventory {
-  display: flex;
+  display: grid;
   gap: 16px;
+  grid-template-columns: repeat(3, 1fr);
   margin-left: -8px;
   margin-right: -8px;
   width: 100%;
@@ -72,10 +73,9 @@ main header h1::before {
 .item {
   background-color: var(--adobe-surface-tile);
   border-radius: var(--adobe-radius-lg);
-  flex-basis: 0;
-  flex-grow: 1;
-  float: left;
-  max-width: 220px;
+  display: flex;
+  flex-direction: column;
+  max-width: none;
   padding: 16px;
 }
 
@@ -85,6 +85,7 @@ main header h1::before {
   font-weight: 600;
   margin-bottom: 8px;
   margin-top: 12px;
+  min-height: 2.5em;
 }
 
 .thumbnail {
@@ -175,7 +176,9 @@ main button {
 }
 
 .button-wrapper {
+  align-items: stretch;
   display: flex;
+  margin-top: auto;
   text-align: center;
   width: 100%;
 }
@@ -190,14 +193,17 @@ main button {
   box-sizing: border-box;
   color: var(--adobe-ink);
   display: flex;
-  flex-basis: 0;
-  flex-shrink: 1;
+  flex: 1;
   font-size: 15px;
   font-weight: 700;
   justify-content: center;
-  min-height: 32px;
+  min-height: 36px;
   padding: 6px 12px;
-  width: 80%;
+}
+
+main .button-wrapper button {
+  flex: 1;
+  min-height: 36px;
 }
 
 .cart {
