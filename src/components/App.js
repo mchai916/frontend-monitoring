@@ -2,9 +2,9 @@
 
 import React, { Component } from "react";
 import "./App.css";
-import wrenchImg from "../assets/wrench.png";
-import nailsImg from "../assets/nails.png";
-import hammerImg from "../assets/hammer.png";
+import blissImg from "../assets/bliss.png";
+import afghanGirlImg from "../assets/afghan-girl.jpg";
+import earthriseImg from "../assets/earthrise.jpg";
 
 const request = require('request');
 
@@ -18,30 +18,26 @@ class App extends Component {
       cart: []
     };
 
-    // generate random email
-    this.email =
-      Math.random()
-        .toString(36)
-        .substring(2, 6) + "@yahoo.com";
+    this.email = "michael@chai.com";
 
     this.store = [
       {
-        id: "wrench",
-        name: "Wrench",
-        price: 500,
-        img: wrenchImg
+        id: "bliss",
+        name: "Bliss (Windows XP)",
+        price: 2500,
+        img: blissImg
       },
       {
-        id: "nails",
-        name: "Nails",
-        price: 25,
-        img: nailsImg
+        id: "afghan-girl",
+        name: "Afghan Girl",
+        price: 5000,
+        img: afghanGirlImg
       },
       {
-        id: "hammer",
-        name: "Hammer",
-        price: 1000,
-        img: hammerImg
+        id: "earthrise",
+        name: "Earthrise",
+        price: 7500,
+        img: earthriseImg
       }
     ];
     this.buyItem = this.buyItem.bind(this);
@@ -142,7 +138,7 @@ class App extends Component {
       <div className="App">
         <main>
           <header>
-            <h1>Online Hardware Store</h1>
+            <h1>Adobe Photo Shop</h1>
           </header>
 
           <div className="inventory">
@@ -156,7 +152,7 @@ class App extends Component {
                   <p>{name}</p>
                   <div className="button-wrapper">
                     <strong>${monify(price)}</strong>
-                    <button onClick={() => this.buyItem(item)}>Buy!</button>
+                    <button onClick={() => this.buyItem(item)}>Buy</button>
                   </div>
                 </div>
               );

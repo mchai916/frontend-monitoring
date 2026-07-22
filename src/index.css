@@ -1,14 +1,51 @@
+:root {
+  /* Adobe brand */
+  --adobe-red: #eb1000;
+
+  /* Spectrum 2 accent & links */
+  --adobe-accent: #3b63fb;
+  --adobe-accent-hover: #274dea;
+  --adobe-link: #274dea;
+
+  /* Neutral ladder (light theme) */
+  --adobe-ink: #131313;
+  --adobe-heading: #000000;
+  --adobe-gray-800: #292929;
+  --adobe-body: #2c2c2c;
+  --adobe-muted: #686868;
+  --adobe-canvas: #ffffff;
+  --adobe-surface: #f8f8f8;
+  --adobe-surface-tile: #f3f3f3;
+  --adobe-hairline: #dadada;
+
+  /* Semantic */
+  --adobe-success: #05834e;
+  --adobe-error: #d73220;
+  --adobe-on-primary: #ffffff;
+
+  /* Typography */
+  --adobe-font: "Source Sans 3", "Adobe Clean", adobe-clean, "Trebuchet MS", sans-serif;
+
+  /* Spacing & shape */
+  --adobe-radius-sm: 4px;
+  --adobe-radius-md: 8px;
+  --adobe-radius-lg: 16px;
+  --adobe-radius-pill: 999px;
+  --adobe-shadow-subtle: rgba(0, 0, 0, 0.06) 0 4px 12px;
+}
+
 body {
   margin: 0;
   padding: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-    sans-serif;
+  background-color: var(--adobe-canvas);
+  color: var(--adobe-body);
+  font-family: var(--adobe-font);
+  font-size: 16px;
+  line-height: 1.25;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
-    monospace;
+  font-family: "Source Code Pro", Menlo, Monaco, Consolas, "Courier New", monospace;
 }
